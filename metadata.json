@@ -1,0 +1,6 @@
+{
+  "name": "Vidyapaatr Landing Page",
+  "description": "Premium 3D landing page for Vidyapaatr educational app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
