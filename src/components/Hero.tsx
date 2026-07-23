@@ -1,101 +1,110 @@
 import { motion } from 'motion/react';
 import { AppStoreButtons } from './AppStoreButtons';
 import { PhoneMockup } from './PhoneMockup';
-import { Sparkles, GraduationCap, Target } from 'lucide-react';
+import { ShieldCheck, GraduationCap, Target, Video, BookOpen, LineChart } from 'lucide-react';
 
 export function Hero() {
   return (
     <section className="relative min-h-screen flex items-center pt-32 pb-20 overflow-hidden">
-      {/* Background Gradients */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[1000px] h-[500px] bg-blue-600/20 rounded-full blur-[120px] pointer-events-none"></div>
+      {/* Premium Background Elements */}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-brand-blue/20 rounded-full blur-[120px] pointer-events-none"></div>
+      <div className="absolute bottom-0 right-0 w-[600px] h-[600px] bg-brand-violet/15 rounded-full blur-[120px] pointer-events-none"></div>
       
       <div className="max-w-7xl mx-auto px-6 lg:px-8 w-full relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
           
           {/* Text Content */}
-          <div className="max-w-2xl">
+          <div className="max-w-2xl text-center lg:text-left mx-auto lg:mx-0">
             <motion.div 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-blue-500/30 bg-blue-500/10 mb-6"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-brand-cyan/30 bg-brand-cyan/10 mb-6 backdrop-blur-sm"
             >
-              <Sparkles className="w-4 h-4 text-amber-400" />
-              <span className="text-xs font-semibold text-blue-200 tracking-wide uppercase">The Future of Education</span>
+              <ShieldCheck className="w-4 h-4 text-brand-cyan" />
+              <span className="text-xs font-bold text-brand-cyan tracking-wide uppercase">Trusted Educational Platform</span>
             </motion.div>
             
             <motion.h1 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.1 }}
-              className="text-5xl lg:text-7xl font-extrabold tracking-tight mb-6"
+              className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold tracking-tight mb-6 leading-[1.1]"
             >
-              Learning That Fits in <span className="text-gradient">Your Pocket.</span>
+              Learning That Fits in <span className="text-gradient block mt-2">Your Pocket.</span>
             </motion.h1>
             
             <motion.p 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2 }}
-              className="text-lg text-slate-400 mb-8 leading-relaxed max-w-xl"
+              className="text-base sm:text-lg text-slate-300 mb-8 leading-relaxed max-w-xl mx-auto lg:mx-0"
             >
-              Learn from expert educators, access quality study resources, track your progress, and grow your future with Vidyapaatr.
+              Learn from expert educators, access quality resources, practice with mock tests, and track your progress — all with Vidyapaatr.
             </motion.p>
             
             <motion.div 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3 }}
+              className="flex flex-col items-center lg:items-start"
             >
-              <AppStoreButtons showQr={true} />
+              <div className="scale-90 sm:scale-100 origin-left">
+                <AppStoreButtons showQr={true} />
+              </div>
               
-              <div className="mt-8 flex items-center gap-4 text-sm text-slate-400">
-                <div className="flex -space-x-2">
-                  {[1, 2, 3, 4].map(i => (
-                    <div key={i} className="w-8 h-8 rounded-full border-2 border-slate-950 bg-slate-800 flex items-center justify-center overflow-hidden">
-                       <img src={`https://i.pravatar.cc/100?img=${i+10}`} alt="User" />
-                    </div>
-                  ))}
-                </div>
-                <p>Trusted by <strong className="text-white">10,000+</strong> ambitious learners.</p>
+              <div className="mt-8 flex items-center gap-3 text-sm text-slate-400">
+                <div className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></div>
+                <p>Built for learners who want to move forward.</p>
               </div>
             </motion.div>
           </div>
 
           {/* 3D Visual Content */}
           <motion.div 
-            initial={{ opacity: 0, scale: 0.9 }}
+            initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ delay: 0.4, duration: 0.8 }}
-            className="relative lg:h-[600px] flex items-center justify-center"
+            className="relative h-[500px] sm:h-[600px] flex items-center justify-center mt-10 lg:mt-0"
           >
             <PhoneMockup />
             
-            {/* Floating feature cards around the phone */}
+            {/* Floating feature cards (Hidden on very small mobile) */}
             <motion.div 
               animate={{ y: [-10, 10, -10] }}
               transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-              className="absolute top-1/4 -left-4 lg:-left-12 glass px-4 py-3 rounded-2xl flex items-center gap-3 z-20"
+              className="hidden sm:flex absolute top-[15%] left-0 lg:-left-12 glass px-4 py-3 rounded-2xl items-center gap-3 z-20 shadow-xl border border-white/20"
             >
-              <div className="bg-blue-500/20 p-2 rounded-lg">
-                <GraduationCap className="w-5 h-5 text-blue-400" />
+              <div className="bg-brand-blue/20 p-2 rounded-lg">
+                <Video className="w-5 h-5 text-brand-blue" />
               </div>
               <div>
-                <div className="text-sm font-bold text-white">Live Classes</div>
-                <div className="text-xs text-slate-400">Daily sessions</div>
+                <div className="text-sm font-bold text-white font-display">Live Classes</div>
               </div>
             </motion.div>
             
             <motion.div 
               animate={{ y: [10, -10, 10] }}
               transition={{ duration: 6, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-              className="absolute bottom-1/4 -right-4 lg:-right-8 glass px-4 py-3 rounded-2xl flex items-center gap-3 z-20"
+              className="hidden sm:flex absolute bottom-[25%] right-0 lg:-right-8 glass px-4 py-3 rounded-2xl items-center gap-3 z-20 shadow-xl border border-white/20"
             >
-              <div className="bg-violet-500/20 p-2 rounded-lg">
-                <Target className="w-5 h-5 text-violet-400" />
+              <div className="bg-brand-violet/20 p-2 rounded-lg">
+                <Target className="w-5 h-5 text-brand-violet" />
               </div>
               <div>
-                <div className="text-sm font-bold text-white">Mock Tests</div>
-                <div className="text-xs text-slate-400">Real-time analysis</div>
+                <div className="text-sm font-bold text-white font-display">Mock Tests</div>
+              </div>
+            </motion.div>
+
+            <motion.div 
+              animate={{ y: [-8, 8, -8] }}
+              transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
+              className="hidden md:flex absolute top-[60%] left-4 lg:-left-4 glass px-4 py-3 rounded-2xl items-center gap-3 z-20 shadow-xl border border-white/20"
+            >
+              <div className="bg-brand-gold/20 p-2 rounded-lg">
+                <LineChart className="w-5 h-5 text-brand-gold" />
+              </div>
+              <div>
+                <div className="text-sm font-bold text-white font-display">Progress</div>
               </div>
             </motion.div>
           </motion.div>

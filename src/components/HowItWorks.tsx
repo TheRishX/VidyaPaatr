@@ -1,41 +1,41 @@
 import { motion } from 'motion/react';
-import { DownloadCloud, Layers, Zap, Trophy } from 'lucide-react';
+import { Download, Compass, Activity, Trophy } from 'lucide-react';
 
 const steps = [
   {
-    icon: <DownloadCloud className="w-6 h-6 text-blue-400" />,
+    icon: <Download className="w-6 h-6 text-brand-blue" />,
     title: "Download App",
-    desc: "Get Vidyapaatr from Play Store or App Store."
+    desc: "Get the Vidyapaatr app from Google Play or the App Store."
   },
   {
-    icon: <Layers className="w-6 h-6 text-violet-400" />,
-    title: "Choose Course",
-    desc: "Select your goal from 30+ expert-led programs."
+    icon: <Compass className="w-6 h-6 text-brand-cyan" />,
+    title: "Explore Resources",
+    desc: "Browse courses, live classes, and expert-curated materials."
   },
   {
-    icon: <Zap className="w-6 h-6 text-amber-400" />,
-    title: "Learn Daily",
-    desc: "Attend live classes and solve practice questions."
+    icon: <Activity className="w-6 h-6 text-brand-violet" />,
+    title: "Learn & Practice",
+    desc: "Attend classes, solve mock tests, and track your daily progress."
   },
   {
-    icon: <Trophy className="w-6 h-6 text-emerald-400" />,
-    title: "Achieve Goal",
-    desc: "Track progress and ace your final examinations."
+    icon: <Trophy className="w-6 h-6 text-brand-gold" />,
+    title: "Achieve Goals",
+    desc: "Reach your academic and career milestones with confidence."
   }
 ];
 
 export function HowItWorks() {
   return (
-    <section id="programs" className="py-24">
+    <section id="how-it-works" className="py-24">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold mb-4">Your path to <span className="text-gradient">success.</span></h2>
-          <p className="text-slate-400 text-lg">Four simple steps to transform your educational journey.</p>
+          <h2 className="text-3xl md:text-5xl font-extrabold mb-4">Your Learning Journey, <span className="text-gradient">Simplified.</span></h2>
+          <p className="text-slate-400 text-lg">Four steps to transform how you study.</p>
         </div>
 
-        <div className="grid md:grid-cols-4 gap-8 relative">
+        <div className="grid md:grid-cols-4 gap-12 md:gap-8 relative">
           {/* Connecting Line (Desktop) */}
-          <div className="hidden md:block absolute top-12 left-[10%] right-[10%] h-[2px] bg-gradient-to-r from-blue-500/0 via-blue-500/20 to-blue-500/0"></div>
+          <div className="hidden md:block absolute top-12 left-[12%] right-[12%] h-[2px] bg-gradient-to-r from-brand-blue/0 via-brand-blue/30 to-brand-blue/0"></div>
 
           {steps.map((step, index) => (
             <motion.div 
@@ -44,19 +44,19 @@ export function HowItWorks() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="relative flex flex-col items-center text-center"
+              className="relative flex flex-col items-center text-center group"
             >
-              <div className="w-24 h-24 glass rounded-full flex items-center justify-center mb-6 relative z-10">
-                <div className="absolute inset-2 bg-slate-800 rounded-full flex items-center justify-center">
+              <div className="w-24 h-24 glass rounded-full flex items-center justify-center mb-6 relative z-10 shadow-lg group-hover:scale-105 transition-transform duration-300">
+                <div className="absolute inset-2 bg-brand-navy rounded-full flex items-center justify-center border border-white/5">
                   {step.icon}
                 </div>
                 {/* Step Number Badge */}
-                <div className="absolute -top-2 -right-2 w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center text-sm font-bold border-4 border-slate-950">
+                <div className="absolute -top-2 -right-2 w-8 h-8 bg-brand-blue rounded-full flex items-center justify-center text-sm font-bold border-4 border-brand-navy text-white shadow-md">
                   {index + 1}
                 </div>
               </div>
-              <h3 className="text-xl font-bold text-white mb-2">{step.title}</h3>
-              <p className="text-slate-400 text-sm max-w-[200px]">{step.desc}</p>
+              <h3 className="text-xl font-bold text-white mb-2 font-display">{step.title}</h3>
+              <p className="text-slate-400 text-sm max-w-[220px]">{step.desc}</p>
             </motion.div>
           ))}
         </div>

@@ -51,9 +51,9 @@ export function PhoneMockup() {
               <div className="absolute -right-4 -top-4 w-24 h-24 bg-white/10 rounded-full blur-xl"></div>
               <div className="flex gap-2 items-center mb-2">
                 <span className="px-2 py-0.5 bg-red-500 rounded text-[10px] font-bold uppercase tracking-wider text-white">Live</span>
-                <span className="text-xs text-blue-100">Physics 101</span>
+                <span className="text-xs text-blue-100">Computer Course</span>
               </div>
-              <h4 className="font-bold text-white mb-3">Quantum Mechanics</h4>
+              <h4 className="font-bold text-white mb-3">Web Development</h4>
               <button className="flex items-center gap-1 text-xs bg-white text-blue-900 px-3 py-1.5 rounded-full font-bold">
                 <PlayCircle className="w-3 h-3" /> Join Now
               </button>

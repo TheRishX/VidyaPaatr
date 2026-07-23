@@ -1,8 +1,15 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;600;700;800&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Sora', ui-sans-serif, system-ui, sans-serif;
+  
+  --color-brand-navy: #071A3D;
+  --color-brand-blue: #2563EB;
+  --color-brand-violet: #7C3AED;
+  --color-brand-gold: #FBBF24;
+  --color-brand-cyan: #22D3EE;
 }
 
 @layer utilities {
@@ -10,19 +17,26 @@
     @apply bg-white/5 backdrop-blur-xl border border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.1)];
   }
   .glass-card {
-    @apply bg-slate-900/40 backdrop-blur-md border border-white/10;
+    @apply bg-brand-navy/40 backdrop-blur-md border border-white/10;
   }
   .text-gradient {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-400 via-violet-400 to-blue-500;
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-cyan via-brand-blue to-brand-violet;
   }
   .text-gradient-gold {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-amber-200 to-amber-500;
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-gold to-yellow-200;
+  }
+  .font-display {
+    font-family: var(--font-display);
   }
 }
 
 body {
-  font-family: 'Manrope', sans-serif;
-  background-color: #020617; /* slate-950 */
+  font-family: var(--font-sans);
+  background-color: var(--color-brand-navy);
   color: #f8fafc; /* slate-50 */
   overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
 }
