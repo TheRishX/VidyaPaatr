@@ -29,13 +29,13 @@ export function HowItWorks() {
     <section id="how-it-works" className="py-24">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-extrabold mb-4">Your Learning Journey, <span className="text-gradient">Simplified.</span></h2>
-          <p className="text-slate-400 text-lg">Four steps to transform how you study.</p>
+          <h2 className="text-3xl md:text-5xl font-extrabold mb-4 text-slate-900">Your Learning Journey, <span className="text-gradient">Simplified.</span></h2>
+          <p className="text-slate-600 text-lg">Four steps to transform how you study.</p>
         </div>
 
         <div className="grid md:grid-cols-4 gap-12 md:gap-8 relative">
           {/* Connecting Line (Desktop) */}
-          <div className="hidden md:block absolute top-12 left-[12%] right-[12%] h-[2px] bg-gradient-to-r from-brand-blue/0 via-brand-blue/30 to-brand-blue/0"></div>
+          <div className="hidden md:block absolute top-12 left-[12%] right-[12%] h-[2px] bg-gradient-to-r from-slate-200/0 via-slate-200 to-slate-200/0"></div>
 
           {steps.map((step, index) => (
             <motion.div 
@@ -46,17 +46,17 @@ export function HowItWorks() {
               transition={{ delay: index * 0.1 }}
               className="relative flex flex-col items-center text-center group"
             >
-              <div className="w-24 h-24 glass rounded-full flex items-center justify-center mb-6 relative z-10 shadow-lg group-hover:scale-105 transition-transform duration-300">
-                <div className="absolute inset-2 bg-brand-navy rounded-full flex items-center justify-center border border-white/5">
+              <div className="w-24 h-24 glass rounded-full flex items-center justify-center mb-6 relative z-10 shadow-sm group-hover:scale-105 transition-transform duration-300 border border-slate-200">
+                <div className="absolute inset-2 bg-white rounded-full flex items-center justify-center border border-slate-100 shadow-sm">
                   {step.icon}
                 </div>
                 {/* Step Number Badge */}
-                <div className="absolute -top-2 -right-2 w-8 h-8 bg-brand-blue rounded-full flex items-center justify-center text-sm font-bold border-4 border-brand-navy text-white shadow-md">
+                <div className="absolute -top-2 -right-2 w-8 h-8 bg-brand-blue rounded-full flex items-center justify-center text-sm font-bold border-4 border-white text-white shadow-md">
                   {index + 1}
                 </div>
               </div>
-              <h3 className="text-xl font-bold text-white mb-2 font-display">{step.title}</h3>
-              <p className="text-slate-400 text-sm max-w-[220px]">{step.desc}</p>
+              <h3 className="text-xl font-bold text-slate-900 mb-2 font-display">{step.title}</h3>
+              <p className="text-slate-600 text-sm max-w-[220px]">{step.desc}</p>
             </motion.div>
           ))}
         </div>

@@ -17,7 +17,7 @@ export function Navbar() {
   const links = ['Features', 'How It Works', 'Courses', 'Results', 'FAQs', 'Contact'];
 
   return (
-    <nav className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${scrolled ? 'bg-brand-navy/90 backdrop-blur-lg border-b border-white/10 py-3' : 'bg-transparent py-5'}`}>
+    <nav className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${scrolled ? 'bg-white/90 backdrop-blur-lg border-b border-slate-200 py-3' : 'bg-transparent py-5'}`}>
       <div className="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between">
         
         {/* Logo */}
@@ -25,13 +25,13 @@ export function Navbar() {
           <div className="bg-gradient-to-tr from-brand-blue to-brand-gold p-1.5 rounded-lg flex items-center justify-center">
             <BookOpen className="w-6 h-6 text-brand-navy fill-brand-gold" />
           </div>
-          <span className="text-xl font-bold font-display tracking-tight text-white">Vidyapaatr</span>
+          <span className="text-xl font-bold font-display tracking-tight text-slate-900">Vidyapaatr</span>
         </div>
 
         {/* Desktop Links */}
         <div className="hidden lg:flex items-center gap-8">
           {links.map((link) => (
-            <a key={link} href={`#${link.toLowerCase().replace(/ /g, '-')}`} className="text-sm font-medium text-slate-300 hover:text-white transition-colors">
+            <a key={link} href={`#${link.toLowerCase().replace(/ /g, '-')}`} className="text-sm font-medium text-slate-600 hover:text-brand-blue transition-colors">
               {link}
             </a>
           ))}
@@ -66,7 +66,7 @@ export function Navbar() {
         </div>
 
         {/* Mobile Toggle */}
-        <button className="lg:hidden text-white p-2" onClick={() => setIsOpen(!isOpen)} aria-label="Toggle menu">
+        <button className="lg:hidden text-slate-900 p-2" onClick={() => setIsOpen(!isOpen)} aria-label="Toggle menu">
           {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
         </button>
       </div>
@@ -78,11 +78,11 @@ export function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden absolute top-full left-0 right-0 bg-brand-navy border-b border-white/10 overflow-hidden shadow-2xl"
+            className="lg:hidden absolute top-full left-0 right-0 bg-white border-b border-slate-200 overflow-hidden shadow-2xl"
           >
             <div className="p-6 flex flex-col gap-4">
               {links.map((link) => (
-                <a key={link} href={`#${link.toLowerCase().replace(/ /g, '-')}`} className="text-base font-medium text-slate-300 py-2 border-b border-white/5" onClick={() => setIsOpen(false)}>
+                <a key={link} href={`#${link.toLowerCase().replace(/ /g, '-')}`} className="text-base font-medium text-slate-700 py-2 border-b border-slate-100" onClick={() => setIsOpen(false)}>
                   {link}
                 </a>
               ))}

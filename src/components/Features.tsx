@@ -46,11 +46,11 @@ const features = [
 
 export function Features() {
   return (
-    <section id="features" className="py-24 relative z-10 bg-slate-900/20">
+    <section id="features" className="py-24 relative z-10 bg-slate-100/50">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-3xl md:text-5xl font-extrabold mb-6 leading-tight">Everything You Need to <span className="text-gradient">Learn With Confidence.</span></h2>
-          <p className="text-slate-400 text-lg">Our application is engineered to provide a comprehensive, distraction-free environment for serious students.</p>
+          <h2 className="text-3xl md:text-5xl font-extrabold mb-6 leading-tight text-slate-900">Everything You Need to <span className="text-gradient">Learn With Confidence.</span></h2>
+          <p className="text-slate-600 text-lg">Our application is engineered to provide a comprehensive, distraction-free environment for serious students.</p>
         </div>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
@@ -62,14 +62,14 @@ export function Features() {
               viewport={{ once: true, margin: "-50px" }}
               transition={{ delay: index * 0.05 }}
               whileHover={{ y: -4, scale: 1.01 }}
-              className="glass p-6 md:p-8 rounded-3xl relative overflow-hidden group border border-white/5 hover:border-white/20 transition-all duration-300"
+              className="glass p-6 md:p-8 rounded-3xl relative overflow-hidden group border border-slate-200 hover:border-brand-blue/30 transition-all duration-300"
             >
-              <div className="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <div className="w-12 h-12 bg-brand-navy/80 rounded-2xl flex items-center justify-center mb-5 shadow-inner">
+              <div className="absolute inset-0 bg-gradient-to-br from-brand-blue/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="w-12 h-12 bg-white rounded-2xl flex items-center justify-center mb-5 shadow-sm border border-slate-100">
                 {feature.icon}
               </div>
-              <h3 className="text-lg font-bold text-white mb-2 font-display">{feature.title}</h3>
-              <p className="text-slate-400 text-sm leading-relaxed">
+              <h3 className="text-lg font-bold text-slate-900 mb-2 font-display">{feature.title}</h3>
+              <p className="text-slate-600 text-sm leading-relaxed">
                 {feature.description}
               </p>
             </motion.div>

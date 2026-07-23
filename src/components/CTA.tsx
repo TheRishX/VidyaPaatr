@@ -6,10 +6,10 @@ export function CTA() {
   return (
     <section className="py-24 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <div className="relative rounded-[2rem] md:rounded-[3rem] overflow-hidden bg-gradient-to-br from-brand-navy via-blue-900 to-brand-violet border border-white/10 shadow-2xl">
+        <div className="relative rounded-[2rem] md:rounded-[3rem] overflow-hidden bg-gradient-to-br from-blue-50 via-indigo-50 to-blue-100 border border-slate-200 shadow-xl">
           {/* Abstract background blobs */}
-          <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-brand-cyan/20 blur-[100px] rounded-full pointer-events-none translate-x-1/3 -translate-y-1/3"></div>
-          <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-brand-gold/20 blur-[100px] rounded-full pointer-events-none -translate-x-1/3 translate-y-1/3"></div>
+          <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-brand-blue/10 blur-[100px] rounded-full pointer-events-none translate-x-1/3 -translate-y-1/3"></div>
+          <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-brand-violet/10 blur-[100px] rounded-full pointer-events-none -translate-x-1/3 translate-y-1/3"></div>
           
           <div className="relative z-10 grid lg:grid-cols-2 gap-12 items-center p-8 sm:p-12 md:p-16 lg:p-20">
             <div className="text-center lg:text-left">
@@ -17,16 +17,16 @@ export function CTA() {
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 leading-tight font-display"
+                className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-slate-900 mb-6 leading-tight font-display"
               >
-                Your Future Starts With <span className="text-gradient-gold block mt-2">One Download.</span>
+                Your Future Starts With <span className="text-gradient block mt-2">One Download.</span>
               </motion.h2>
               <motion.p 
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: 0.1 }}
-                className="text-base sm:text-lg text-blue-100 mb-10 max-w-md mx-auto lg:mx-0"
+                className="text-base sm:text-lg text-slate-600 mb-10 max-w-md mx-auto lg:mx-0"
               >
                 Join Vidyapaatr today and turn every learning moment into measurable progress. Available now on your favorite devices.
               </motion.p>
@@ -64,14 +64,14 @@ export function CTA() {
                 <motion.div 
                   animate={{ y: [-10, 10, -10] }}
                   transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-                  className="absolute -left-8 xl:-left-12 top-1/4 glass p-3 xl:p-4 rounded-2xl z-20 shadow-xl border border-white/20 flex items-center gap-3"
+                  className="absolute -left-8 xl:-left-12 top-1/4 glass p-3 xl:p-4 rounded-2xl z-20 flex items-center gap-3 border border-slate-200"
                 >
                   <div className="w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center shrink-0">
-                    <CheckCircle className="w-5 h-5 text-emerald-400" />
+                    <CheckCircle className="w-5 h-5 text-emerald-500" />
                   </div>
                   <div>
-                    <div className="text-sm font-bold text-white font-display">Course Completed</div>
-                    <div className="text-xs text-slate-300">Computer Course</div>
+                    <div className="text-sm font-bold text-slate-900 font-display">Course Completed</div>
+                    <div className="text-xs text-slate-500">Computer Course</div>
                   </div>
                 </motion.div>
                 
@@ -79,14 +79,14 @@ export function CTA() {
                 <motion.div 
                   animate={{ y: [10, -10, 10] }}
                   transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-                  className="absolute -right-4 xl:-right-8 bottom-1/4 glass p-3 xl:p-4 rounded-2xl z-20 shadow-xl border border-white/20 flex items-center gap-3"
+                  className="absolute -right-4 xl:-right-8 bottom-1/4 glass p-3 xl:p-4 rounded-2xl z-20 flex items-center gap-3 border border-slate-200"
                 >
                   <div className="w-10 h-10 rounded-full bg-brand-gold/20 flex items-center justify-center shrink-0">
                     <Trophy className="w-5 h-5 text-brand-gold" />
                   </div>
                   <div>
-                    <div className="text-sm font-bold text-white font-display">Top 1%</div>
-                    <div className="text-xs text-slate-300">Weekly Leaderboard</div>
+                    <div className="text-sm font-bold text-slate-900 font-display">Top 1%</div>
+                    <div className="text-xs text-slate-500">Weekly Leaderboard</div>
                   </div>
                 </motion.div>
               </div>

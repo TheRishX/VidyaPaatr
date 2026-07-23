@@ -41,27 +41,27 @@ export function FAQ() {
   };
 
   return (
-    <section id="faqs" className="py-24 bg-slate-900/30">
+    <section id="faqs" className="py-24 bg-slate-50">
       <div className="max-w-3xl mx-auto px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-5xl font-extrabold mb-4 font-display">Frequently Asked <span className="text-gradient">Questions</span></h2>
-          <p className="text-slate-400">Everything you need to know about the Vidyapaatr app.</p>
+          <h2 className="text-3xl md:text-5xl font-extrabold mb-4 font-display text-slate-900">Frequently Asked <span className="text-gradient">Questions</span></h2>
+          <p className="text-slate-600">Everything you need to know about the Vidyapaatr app.</p>
         </div>
 
         <div className="space-y-4">
           {faqs.map((faq, index) => (
             <div 
               key={index} 
-              className={`glass rounded-2xl border transition-colors duration-300 ${openIndex === index ? 'border-brand-blue/50 bg-white/10' : 'border-white/5 hover:border-white/10'}`}
+              className={`glass rounded-2xl border transition-colors duration-300 ${openIndex === index ? 'border-brand-blue/50 bg-white' : 'border-slate-200 hover:border-brand-blue/30'}`}
             >
               <button
                 className="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none"
                 onClick={() => toggle(index)}
                 aria-expanded={openIndex === index}
               >
-                <span className="font-semibold text-white pr-4">{faq.question}</span>
+                <span className="font-semibold text-slate-900 pr-4">{faq.question}</span>
                 <ChevronDown 
-                  className={`w-5 h-5 text-slate-400 shrink-0 transition-transform duration-300 ${openIndex === index ? 'rotate-180 text-brand-cyan' : ''}`} 
+                  className={`w-5 h-5 text-slate-400 shrink-0 transition-transform duration-300 ${openIndex === index ? 'rotate-180 text-brand-blue' : ''}`} 
                 />
               </button>
               <AnimatePresence>
@@ -73,7 +73,7 @@ export function FAQ() {
                     transition={{ duration: 0.3, ease: "easeInOut" }}
                     className="overflow-hidden"
                   >
-                    <div className="px-6 pb-5 pt-0 text-slate-300 text-sm leading-relaxed border-t border-white/5 mt-2 pt-4">
+                    <div className="px-6 pb-5 pt-0 text-slate-600 text-sm leading-relaxed border-t border-slate-100 mt-2 pt-4">
                       {faq.answer}
                     </div>
                   </motion.div>

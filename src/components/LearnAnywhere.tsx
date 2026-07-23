@@ -3,8 +3,8 @@ import { Smartphone, Tablet, Laptop } from 'lucide-react';
 
 export function LearnAnywhere() {
   return (
-    <section className="py-24 relative overflow-hidden bg-brand-navy border-y border-white/5">
-      <div className="absolute right-0 top-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-brand-violet/10 rounded-full blur-[100px] pointer-events-none"></div>
+    <section className="py-24 relative overflow-hidden bg-white border-y border-slate-200">
+      <div className="absolute right-0 top-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-brand-violet/5 rounded-full blur-[100px] pointer-events-none"></div>
       
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -17,9 +17,9 @@ export function LearnAnywhere() {
                   initial={{ opacity: 0, x: -30 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
-                  className="absolute left-0 sm:left-4 top-1/4 w-56 sm:w-72 h-36 sm:h-48 glass rounded-xl border border-white/10 bg-brand-navy flex items-center justify-center shadow-2xl"
+                  className="absolute left-0 sm:left-4 top-1/4 w-56 sm:w-72 h-36 sm:h-48 glass rounded-xl border border-slate-200 bg-slate-50 flex items-center justify-center shadow-md"
                 >
-                   <Laptop className="w-12 h-12 text-slate-500" />
+                   <Laptop className="w-12 h-12 text-slate-300" />
                 </motion.div>
                 
                 {/* Tablet Middle */}
@@ -28,7 +28,7 @@ export function LearnAnywhere() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: 0.2 }}
-                  className="absolute right-12 sm:right-24 bottom-4 sm:bottom-12 w-40 sm:w-56 h-56 sm:h-72 glass rounded-2xl border border-white/10 bg-brand-navy/90 flex items-center justify-center shadow-2xl z-10 backdrop-blur-xl"
+                  className="absolute right-12 sm:right-24 bottom-4 sm:bottom-12 w-40 sm:w-56 h-56 sm:h-72 glass rounded-2xl border border-slate-200 bg-white/90 flex items-center justify-center shadow-lg z-10 backdrop-blur-xl"
                 >
                    <Tablet className="w-10 h-10 text-slate-400" />
                 </motion.div>
@@ -54,8 +54,8 @@ export function LearnAnywhere() {
           </div>
 
           <div className="order-1 lg:order-2">
-            <h2 className="text-3xl md:text-5xl font-extrabold mb-6 leading-tight">Study on your own <span className="text-gradient">schedule.</span></h2>
-            <p className="text-slate-300 text-lg mb-8 leading-relaxed">
+            <h2 className="text-3xl md:text-5xl font-extrabold mb-6 leading-tight text-slate-900">Study on your own <span className="text-gradient">schedule.</span></h2>
+            <p className="text-slate-600 text-lg mb-8 leading-relaxed">
               Vidyapaatr ensures your learning never stops. Whether you're commuting with your phone, taking detailed notes on your tablet, or focusing deeply on your laptop, your progress is perfectly synced across all devices.
             </p>
             
@@ -65,13 +65,13 @@ export function LearnAnywhere() {
                 { icon: <Tablet className="w-5 h-5" />, title: "Tablet Optimized", text: "Expansive interfaces perfect for reading PDFs and e-books." },
                 { icon: <Laptop className="w-5 h-5" />, title: "Web Platform", text: "Full-featured dashboard for deep, distraction-free study sessions." }
               ].map((item, i) => (
-                <li key={i} className="flex items-start gap-4 text-slate-300">
-                  <div className="w-10 h-10 rounded-full bg-brand-blue/10 flex items-center justify-center text-brand-cyan shrink-0 mt-1">
+                <li key={i} className="flex items-start gap-4 text-slate-700">
+                  <div className="w-10 h-10 rounded-full bg-brand-blue/10 flex items-center justify-center text-brand-blue shrink-0 mt-1">
                     {item.icon}
                   </div>
                   <div>
-                    <h4 className="text-white font-bold mb-1 font-display">{item.title}</h4>
-                    <span className="text-sm text-slate-400">{item.text}</span>
+                    <h4 className="text-slate-900 font-bold mb-1 font-display">{item.title}</h4>
+                    <span className="text-sm text-slate-500">{item.text}</span>
                   </div>
                 </li>
               ))}
